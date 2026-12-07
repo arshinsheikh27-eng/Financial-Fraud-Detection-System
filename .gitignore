@@ -223,3 +223,17 @@ __marimo__/
 data/raw/
 data/processed/*.csv
 data/processed/model_ready/*.csv
+
+# Local database and sensitive files
+*.db
+*.sqlite3
+.env
+.env.*
+
+# Python virtual environments
+venv/
+.venv/
+
+# IDE and temporary files
+.vscode/
+.DS_Store
